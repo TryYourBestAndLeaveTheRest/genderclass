@@ -1,4 +1,4 @@
-# HNG Backend - Gender Classifier API
+# GenderClass - Gender Classifier API
 
 A Node.js + Express service that exposes one endpoint:
 
